@@ -12,7 +12,40 @@
       ],
       "tipo": "norma",
       "titolo": "Le norme di riferimento dei libri, verificate a dicembre 2026",
-      "testo": "L’elenco delle norme su cui sono scritti i tre libri è ora anche in questa pagina, nella sezione «Norme di riferimento», con i collegamenti ai testi del Ministero."
+      "testo": "L’elenco delle norme su cui sono scritti i tre libri è ora anche in questa pagina, nella sezione «Norme di riferimento», con i collegamenti ai testi del Ministero.",
+      "riferimenti": [
+        {
+          "t": "D.Lgs. 18 luglio 2005, n. 171 (Codice della nautica da diporto)",
+          "u": "https://www.mit.gov.it/normativa/decreto-legislativo-numero-171-del-18072005"
+        },
+        {
+          "t": "D.M. 29 luglio 2008, n. 146 (Regolamento), modificato dal D.M. 17 settembre 2024, n. 133"
+        },
+        {
+          "t": "D.M. 10 agosto 2021, n. 323 (programmi d’esame)"
+        },
+        {
+          "t": "Decreto dirigenziale n. 131 del 31 maggio 2022 (quiz e carteggi A, B, C)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-131-del-31052022"
+        },
+        {
+          "t": "Decreto dirigenziale n. 62 del 18 aprile 2025 (quiz D1)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-62-del-18042025"
+        },
+        {
+          "t": "D.M. 27 novembre 2024 (corso ed esame D1)"
+        },
+        {
+          "t": "Decreto dirigenziale n. 199 del 22 aprile 2026 (patente D1)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-n-199-del-22042026"
+        },
+        {
+          "t": "Regolamento internazionale per prevenire gli abbordi in mare (COLREG 1972)"
+        },
+        {
+          "t": "Decreto del Ministero della Salute 1° ottobre 2015 (cassetta di pronto soccorso)"
+        }
+      ]
     },
     {
       "id": "2026-12-26ter",
@@ -22,7 +55,19 @@
       ],
       "tipo": "norma",
       "titolo": "Barche di bandiera estera di proprietari italiani: attestazione di idoneità",
-      "testo": "La legge 7 maggio 2026, n. 70 ha aggiunto al Codice della nautica l’articolo 26-ter, in vigore dal 31 ottobre 2026: le unità da diporto fino a 24 metri di bandiera estera, di proprietà di residenti o società con sede in Italia, che navigano o sostano in acque italiane devono avere le certificazioni dello Stato di bandiera oppure, se quello Stato non le prevede, un’attestazione di un organismo notificato, valida 5 anni. Non sostituisce le certificazioni di sicurezza italiane. Chiarimenti nella circolare del Ministero n. 11265 del 18 giugno 2026."
+      "testo": "La legge 7 maggio 2026, n. 70 ha aggiunto al Codice della nautica l’articolo 26-ter, in vigore dal 31 ottobre 2026: le unità da diporto fino a 24 metri di bandiera estera, di proprietà di residenti o società con sede in Italia, che navigano o sostano in acque italiane devono avere le certificazioni dello Stato di bandiera oppure, se quello Stato non le prevede, un’attestazione di un organismo notificato, valida 5 anni. Non sostituisce le certificazioni di sicurezza italiane. Chiarimenti nella circolare del Ministero n. 11265 del 18 giugno 2026.",
+      "riferimenti": [
+        {
+          "t": "Art. 26-ter del D.Lgs. 171/2005, introdotto dalla legge 7 maggio 2026, n. 70"
+        },
+        {
+          "t": "Decreto-legge 7 agosto 2026, n. 144, art. 1, comma 10 (entrata in vigore al 31 ottobre 2026)"
+        },
+        {
+          "t": "Circolare MIT prot. n. 11265 del 18 giugno 2026",
+          "u": "https://www.mit.gov.it/normativa/circolare-protocollo-11265-del-18062026"
+        }
+      ]
     },
     {
       "id": "2026-12-audio-lezioni",
@@ -34,7 +79,17 @@
       ],
       "tipo": "novita",
       "titolo": "Nel simulatore: audio, lezioni animate e svolgimento dei carteggi",
-      "testo": "Il simulatore legge a voce domande e spiegazioni (sezione «Ascolta» e pulsante «Ascolta» accanto a ogni spiegazione), mostra in 10 lezioni animate le costruzioni del carteggio e la manovra di uomo a mare, e per ognuno dei 135 problemi di carteggio senza limiti ha lo svolgimento guidato, passo per passo. La sezione «Le tue domande più difficili» raccoglie quelle che sbagli più spesso."
+      "testo": "Il simulatore legge a voce domande e spiegazioni (sezione «Ascolta» e pulsante «Ascolta» accanto a ogni spiegazione), mostra in 10 lezioni animate le costruzioni del carteggio e la manovra di uomo a mare, e per ognuno dei 135 problemi di carteggio senza limiti ha lo svolgimento guidato, passo per passo. La sezione «Le tue domande più difficili» raccoglie quelle che sbagli più spesso.",
+      "riferimenti": [
+        {
+          "t": "Decreto dirigenziale n. 131 del 31 maggio 2022 (quiz e carteggi A, B, C)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-131-del-31052022"
+        },
+        {
+          "t": "Decreto dirigenziale n. 62 del 18 aprile 2025 (quiz D1)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-62-del-18042025"
+        }
+      ]
     },
     {
       "id": "2026-12-ed",
@@ -46,7 +101,24 @@
       ],
       "tipo": "novita",
       "titolo": "Edizione di dicembre 2026",
-      "testo": "I tre libri della collana, Volume I, Volume II e D1, sono aggiornati a dicembre 2026, con la mappa dei quiz ministeriali, la riga «All’esame» e un QR per allenarsi sui quiz all’inizio di ogni capitolo, la pagina sui carteggi ufficiali gratuiti, il formulario (anche in A4 da stampare), le frasi trappola, i piani di studio e l’indice analitico. Se il tuo libro riporta «aggiornata a dicembre 2026», non devi correggere nulla."
+      "testo": "I tre libri della collana, Volume I, Volume II e D1, sono aggiornati a dicembre 2026, con la mappa dei quiz ministeriali, la riga «All’esame» e un QR per allenarsi sui quiz all’inizio di ogni capitolo, la pagina sui carteggi ufficiali gratuiti, il formulario (anche in A4 da stampare), le frasi trappola, i piani di studio e l’indice analitico. Se il tuo libro riporta «aggiornata a dicembre 2026», non devi correggere nulla.",
+      "riferimenti": [
+        {
+          "t": "D.M. 29 luglio 2008, n. 146 (Regolamento), modificato dal D.M. 17 settembre 2024, n. 133"
+        },
+        {
+          "t": "Decreto dirigenziale n. 131 del 31 maggio 2022 (quiz e carteggi A, B, C)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-131-del-31052022"
+        },
+        {
+          "t": "Decreto dirigenziale n. 62 del 18 aprile 2025 (quiz D1)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-62-del-18042025"
+        },
+        {
+          "t": "Decreto dirigenziale n. 199 del 22 aprile 2026 (patente D1)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-n-199-del-22042026"
+        }
+      ]
     },
     {
       "id": "2026-11-quiz-dotazioni",
@@ -62,7 +134,19 @@
       "correzione": "Niente da correggere: studia la tabella del libro (Volume I, capitolo 14 e scheda finale; D1, capitolo 3).",
       "fonte": "Il Mare in Testa · Simulatore",
       "fonte_url": "https://antonioflamini.github.io/il-mare-in-testa-simulatore/",
-      "capitolo": "Vol. I cap. 14 e scheda «Dotazioni di sicurezza» · D1 cap. 3"
+      "capitolo": "Vol. I cap. 14 e scheda «Dotazioni di sicurezza» · D1 cap. 3",
+      "riferimenti": [
+        {
+          "t": "D.M. 17 settembre 2024, n. 133 (tabella delle dotazioni di sicurezza del Regolamento)"
+        },
+        {
+          "t": "Circolare MIT prot. n. 30432 del 15 novembre 2024 (37 quesiti esclusi)"
+        },
+        {
+          "t": "Decreto dirigenziale n. 131 del 31 maggio 2022 (quiz e carteggi A, B, C)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-131-del-31052022"
+        }
+      ]
     },
     {
       "id": "2026-11-simulatore",
@@ -76,7 +160,17 @@
       "titolo": "Il simulatore dei quiz ministeriali",
       "testo": "Tutte le domande ufficiali per la patente entro 12 miglia, senza limiti, vela e D1, con la spiegazione di ogni risposta e il rimando al capitolo del manuale. Lo trovi anche nel riquadro qui sotto.",
       "fonte": "Apri il simulatore",
-      "fonte_url": "https://antonioflamini.github.io/il-mare-in-testa-simulatore/"
+      "fonte_url": "https://antonioflamini.github.io/il-mare-in-testa-simulatore/",
+      "riferimenti": [
+        {
+          "t": "Decreto dirigenziale n. 131 del 31 maggio 2022 (quiz e carteggi A, B, C)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-131-del-31052022"
+        },
+        {
+          "t": "Decreto dirigenziale n. 62 del 18 aprile 2025 (quiz D1)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-62-del-18042025"
+        }
+      ]
     },
     {
       "id": "2026-11-ed",
@@ -87,7 +181,21 @@
       ],
       "tipo": "novita",
       "titolo": "Edizione di novembre 2026",
-      "testo": "Questa edizione è allineata al decreto dirigenziale n. 199 del 22 aprile 2026 sulla patente D1, all’elenco dei quiz in vigore e alle durate del certificato di sicurezza pubblicate dalla Guardia Costiera. Se il tuo libro riporta «aggiornata a novembre 2026», non devi correggere nulla."
+      "testo": "Questa edizione è allineata al decreto dirigenziale n. 199 del 22 aprile 2026 sulla patente D1, all’elenco dei quiz in vigore e alle durate del certificato di sicurezza pubblicate dalla Guardia Costiera. Se il tuo libro riporta «aggiornata a novembre 2026», non devi correggere nulla.",
+      "riferimenti": [
+        {
+          "t": "Decreto dirigenziale n. 199 del 22 aprile 2026 (patente D1)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-n-199-del-22042026"
+        },
+        {
+          "t": "Decreto dirigenziale n. 131 del 31 maggio 2022 (quiz e carteggi A, B, C)",
+          "u": "https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-131-del-31052022"
+        },
+        {
+          "t": "Durate del certificato di sicurezza: D.Lgs. 171/2005 e indicazioni della Guardia Costiera",
+          "u": "https://www.guardiacostiera.gov.it"
+        }
+      ]
     },
     {
       "id": "2026-11-carta",

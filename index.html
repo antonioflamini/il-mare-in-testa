@@ -38,6 +38,9 @@
   .item.errata { border-left-color: var(--errata); } .item.norma { border-left-color: var(--norma); } .item.novita { border-left-color: var(--novita); }
   .item h3 { font: 700 17px/1.3 system-ui, Arial, sans-serif; margin: 4px 0 6px; color: var(--navy); }
   .item p { margin: 6px 0; }
+  .rif { margin: 10px 0 2px; padding: 8px 12px; border-top: 1px solid var(--line); font-size: 14px; }
+  .rif b { display: block; font: 600 11px system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+  .rif ul { margin: 0; padding-left: 18px; } .rif li { margin: 2px 0; }
   .tags { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font: 600 11px system-ui, Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
   .tag { padding: 2px 8px; border-radius: 4px; }
   .tag.errata { color: var(--errata); background: var(--errata-bg); } .tag.norma { color: var(--norma); background: var(--norma-bg); } .tag.novita { color: var(--novita); background: var(--novita-bg); }
@@ -182,6 +185,16 @@
       if (v.testo) card.appendChild(el('p', null, v.testo));
       if (v.correzione) {
         var f = el('div', 'fix'); f.appendChild(el('b', null, 'Come correggere il libro')); f.appendChild(document.createTextNode(v.correzione)); card.appendChild(f);
+      }
+      if (v.riferimenti && v.riferimenti.length) {
+        var r = el('div', 'rif'); r.appendChild(el('b', null, 'Riferimento normativo'));
+        var ul = el('ul');
+        v.riferimenti.forEach(function (x) {
+          var li = el('li');
+          if (x.u) { var a = el('a', null, x.t); a.href = x.u; a.rel = 'noopener'; li.appendChild(a); } else li.textContent = x.t;
+          ul.appendChild(li);
+        });
+        r.appendChild(ul); card.appendChild(r);
       }
       if (v.fonte_url) {
         var p = el('p', 'src'); var a = el('a', null, v.fonte || 'Fonte ufficiale'); a.href = v.fonte_url; a.rel = 'noopener'; p.appendChild(a); card.appendChild(p);
