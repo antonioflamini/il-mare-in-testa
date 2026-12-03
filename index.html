@@ -67,6 +67,7 @@
   <nav class="tabs" role="tablist" aria-label="Volume">
     <button class="tab" role="tab" data-vol="1" id="tab-1">Volume I · entro 12 miglia</button>
     <button class="tab" role="tab" data-vol="2" id="tab-2">Volume II · oltre 12 miglia</button>
+    <button class="tab" role="tab" data-vol="3" id="tab-3">D1 · dai 16 anni</button>
     <button class="tab" role="tab" data-vol="0" id="tab-0">Tutti</button>
   </nav>
   <div class="filters" aria-label="Tipo di aggiornamento">
@@ -80,7 +81,7 @@
 
   <section class="box" id="materiali">
     <h2>Materiali da scaricare</h2>
-    <p>La carta didattica dei due volumi in formato A4 orizzontale, con le soluzioni tracciate. Stampala <b>al 100% (dimensioni effettive)</b>: un primo di latitudine deve misurare 13 mm.</p>
+    <p>La carta didattica dei Volumi I e II in formato A4 orizzontale, con le soluzioni tracciate. Stampala <b>al 100% (dimensioni effettive)</b>: un primo di latitudine deve misurare 13 mm.</p>
     <a class="btn" href="carta-didattica-A4.pdf" download>Carta didattica A4 (PDF)</a>
   </section>
 
@@ -102,8 +103,8 @@
 
 <footer>
   <div class="wrap">
-    Il Mare in Testa · Volume I: patente nautica entro le 12 miglia · Volume II: oltre le 12 miglia.<br>
-    Hai trovato un errore nel libro? Scrivimi a <a href="mailto:ilmareintestaantonioflamini@gmail.com?subject=Segnalazione%20libro%20%C2%B7%20Il%20Mare%20in%20Testa&amp;body=Volume%20(I%20o%20II)%3A%0APagina%20o%20capitolo%3A%0ACosa%20non%20torna%3A%0A">ilmareintestaantonioflamini@gmail.com</a> ·
+    Il Mare in Testa · Volume I: patente nautica entro le 12 miglia · Volume II: oltre le 12 miglia · D1: la patente nautica dai 16 anni.<br>
+    Hai trovato un errore nel libro? Scrivimi a <a href="mailto:ilmareintestaantonioflamini@gmail.com?subject=Segnalazione%20libro%20%C2%B7%20Il%20Mare%20in%20Testa&amp;body=Volume%20(I%2C%20II%20o%20D1)%3A%0APagina%20o%20capitolo%3A%0ACosa%20non%20torna%3A%0A">ilmareintestaantonioflamini@gmail.com</a> ·
     <a href="https://amazon.com/author/antonioflamini" rel="noopener">Pagina autore Amazon</a>
   </div>
 </footer>
@@ -139,7 +140,7 @@
       var tags = el('div', 'tags');
       tags.appendChild(el('span', 'tag ' + v.tipo, TYPES[v.tipo] || v.tipo));
       var where = [];
-      if (v.volume && v.volume.length === 1) where.push('Volume ' + (v.volume[0] === 1 ? 'I' : 'II'));
+      if (v.volume && v.volume.length === 1) where.push(v.volume[0] === 3 ? 'D1' : 'Volume ' + (v.volume[0] === 1 ? 'I' : 'II'));
       if (v.capitolo) where.push(v.capitolo);
       if (v.pagina) where.push('pag. ' + v.pagina);
       where.push(fmtDate(v.data));
@@ -159,9 +160,10 @@
   function fromHash() {
     var m = /volume-(\d)/.exec(location.hash);
     if (m) state.vol = +m[1];
+    else if (/^#d1(?![0-9])/i.test(location.hash)) state.vol = 3;
   }
   document.querySelectorAll('.tab').forEach(function (t) {
-    t.addEventListener('click', function () { state.vol = +t.dataset.vol; history.replaceState(null, '', state.vol ? '#volume-' + state.vol : '#tutti'); render(); });
+    t.addEventListener('click', function () { state.vol = +t.dataset.vol; history.replaceState(null, '', state.vol === 3 ? '#d1' : state.vol ? '#volume-' + state.vol : '#tutti'); render(); });
   });
   document.querySelectorAll('.chip').forEach(function (c) {
     c.addEventListener('click', function () { state.type = c.dataset.type; render(); });

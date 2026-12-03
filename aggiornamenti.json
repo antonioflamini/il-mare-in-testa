@@ -1,28 +1,42 @@
 {
-  "edizione": "novembre 2026",
+  "edizione": "dicembre 2026",
   "ultimo_controllo": "2026-11-30",
   "voci": [
+    {
+      "id": "2026-12-ed",
+      "data": "2026-12-03",
+      "volume": [
+        1,
+        2,
+        3
+      ],
+      "tipo": "novita",
+      "titolo": "Edizione di dicembre 2026",
+      "testo": "I due volumi e il volume D1 sono aggiornati a dicembre 2026, con la mappa dei quiz ministeriali, la riga «All’esame» all’inizio di ogni capitolo, il formulario, le frasi trappola, i piani di studio e l’indice analitico. Se il tuo libro riporta «aggiornata a dicembre 2026», non devi correggere nulla."
+    },
     {
       "id": "2026-11-quiz-dotazioni",
       "data": "2026-11-14",
       "volume": [
         1,
-        2
+        2,
+        3
       ],
       "tipo": "norma",
       "titolo": "Dotazioni di sicurezza: il libro segue la norma in vigore",
       "testo": "Il libro riporta la tabella delle dotazioni del D.M. 133/2024, in vigore dal 21 ottobre 2024: per esempio entro 50 miglia 2 fuochi a mano e 2 razzi a paracadute, senza limiti 3 e 3. L’elenco ministeriale dei quiz è del 2022 e alcune domande riportano ancora i valori della tabella precedente. Con la circolare del 15 novembre 2024 il Ministero ha escluso dall’estrazione d’esame 37 quesiti non più conformi: nel simulatore sono segnalati e non entrano nelle simulazioni.",
-      "correzione": "Niente da correggere: studia la tabella del libro (Volume I, capitolo 14 e scheda finale).",
+      "correzione": "Niente da correggere: studia la tabella del libro (Volume I, capitolo 14 e scheda finale; D1, capitolo 3).",
       "fonte": "Il Mare in Testa · Simulatore",
       "fonte_url": "https://antonioflamini.github.io/il-mare-in-testa-simulatore/",
-      "capitolo": "Cap. 14 e scheda «Dotazioni di sicurezza»"
+      "capitolo": "Vol. I cap. 14 e scheda «Dotazioni di sicurezza» · D1 cap. 3"
     },
     {
       "id": "2026-11-simulatore",
       "data": "2026-11-14",
       "volume": [
         1,
-        2
+        2,
+        3
       ],
       "tipo": "novita",
       "titolo": "Il simulatore dei quiz ministeriali",
