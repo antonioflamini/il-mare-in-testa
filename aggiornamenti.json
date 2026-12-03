@@ -3,6 +3,18 @@
   "ultimo_controllo": "2026-11-30",
   "voci": [
     {
+      "id": "2026-12-audio-lezioni",
+      "data": "2026-12-03",
+      "volume": [
+        1,
+        2,
+        3
+      ],
+      "tipo": "novita",
+      "titolo": "Nel simulatore: audio, lezioni animate e svolgimento dei carteggi",
+      "testo": "Il simulatore legge a voce domande e spiegazioni (sezione «Ascolta» e pulsante «Ascolta» accanto a ogni spiegazione), mostra in 10 lezioni animate le costruzioni del carteggio e la manovra di uomo a mare, e per ognuno dei 135 problemi di carteggio senza limiti ha lo svolgimento guidato, passo per passo. La sezione «Le tue domande più difficili» raccoglie quelle che sbagli più spesso."
+    },
+    {
       "id": "2026-12-ed",
       "data": "2026-12-03",
       "volume": [
