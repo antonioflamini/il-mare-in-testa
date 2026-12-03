@@ -1,7 +1,29 @@
 {
   "edizione": "dicembre 2026",
-  "ultimo_controllo": "2026-11-30",
+  "ultimo_controllo": "2026-12-03",
   "voci": [
+    {
+      "id": "2026-12-norme",
+      "data": "2026-12-03",
+      "volume": [
+        1,
+        2,
+        3
+      ],
+      "tipo": "norma",
+      "titolo": "Le norme di riferimento dei libri, verificate a dicembre 2026",
+      "testo": "L’elenco delle norme su cui sono scritti i tre libri è ora anche in questa pagina, nella sezione «Norme di riferimento», con i collegamenti ai testi del Ministero."
+    },
+    {
+      "id": "2026-12-26ter",
+      "data": "2026-12-03",
+      "volume": [
+        2
+      ],
+      "tipo": "norma",
+      "titolo": "Barche di bandiera estera di proprietari italiani: attestazione di idoneità",
+      "testo": "La legge 7 maggio 2026, n. 70 ha aggiunto al Codice della nautica l’articolo 26-ter, in vigore dal 31 ottobre 2026: le unità da diporto fino a 24 metri di bandiera estera, di proprietà di residenti o società con sede in Italia, che navigano o sostano in acque italiane devono avere le certificazioni dello Stato di bandiera oppure, se quello Stato non le prevede, un’attestazione di un organismo notificato, valida 5 anni. Non sostituisce le certificazioni di sicurezza italiane. Chiarimenti nella circolare del Ministero n. 11265 del 18 giugno 2026."
+    },
     {
       "id": "2026-12-audio-lezioni",
       "data": "2026-12-03",
@@ -78,5 +100,6 @@
       "titolo": "Carta didattica in formato A4",
       "testo": "La carta usata nelle simulazioni di carteggio dei due volumi è scaricabile qui sotto, con le soluzioni tracciate. Stampala al 100% su A4 orizzontale."
     }
-  ]
+  ],
+  "fonti_lette": "sito del Ministero e notizie"
 }

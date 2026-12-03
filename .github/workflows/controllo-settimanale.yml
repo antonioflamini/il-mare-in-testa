@@ -30,18 +30,23 @@ jobs:
           mkdir -p controllo
           : > controllo/nuovo.txt
           ok=0
-          # 1) pagina normativa del Ministero (a volte blocca le richieste automatiche)
-          if curl -sSL --retry 3 --max-time 60 -A "Mozilla/5.0" \
-               "https://www.mit.gov.it/temi/patenti-mezzi-abilitazioni/patenti-nautiche/normativa" -o mit.html \
-             && grep -qi "patent" mit.html; then
-            ok=1
-            grep -oiE 'href="[^"]+\.pdf"' mit.html | sed -E 's/^href="//I; s/"$//' | sed 's/^/MIT: /' >> controllo/nuovo.txt || true
-          fi
+          # 1) atti del Ministero: pagina «Normativa» delle patenti nautiche e ricerca «diporto»
+          #    (gli atti sono pagine /normativa/..., non PDF: si registra il titolo di ciascuno)
+          mit=0
+          for u in "https://www.mit.gov.it/temi/patenti-mezzi-abilitazioni/patenti-nautiche/normativa"                    "https://www.mit.gov.it/normativa?search_api_fulltext=diporto"; do
+            if curl -sSL --retry 3 --max-time 60 -A "Mozilla/5.0" "$u" -o mit.html && grep -q '/normativa/' mit.html; then
+              mit=1
+              python3 controllo/atti_mit.py mit.html >> controllo/nuovo.txt
+            fi
+          done
+          [ "$mit" = 1 ] && ok=1
+          echo "mit=$mit" >> "$GITHUB_OUTPUT"
           # 2) notizie degli ultimi 10 giorni su decreti, circolari, quiz e dotazioni
           if curl -sSL --retry 3 --max-time 60 -A "Mozilla/5.0" \
                "https://news.google.com/rss/search?q=%22patente+nautica%22+(decreto+OR+circolare+OR+quiz+OR+D1+OR+D2+OR+dotazioni+OR+regolamento)+when:10d&hl=it&gl=IT&ceid=IT:it" -o notizie.xml \
              && grep -q "<rss" notizie.xml; then
             ok=1
+            echo "notizie=1" >> "$GITHUB_OUTPUT"
             python3 - <<'PY' >> controllo/nuovo.txt
           import re, html
           x = open('notizie.xml', encoding='utf-8', errors='ignore').read()
@@ -85,6 +90,8 @@ jobs:
           p = 'aggiornamenti.json'
           d = json.load(open(p, encoding='utf-8'))
           d['ultimo_controllo'] = datetime.date.today().isoformat()
+          fonti = [n for n, v in (('sito del Ministero', '${{ steps.fonti.outputs.mit }}'), ('notizie', '${{ steps.fonti.outputs.notizie }}')) if v == '1']
+          d['fonti_lette'] = ' e '.join(fonti)
           open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=2) + '\n')
           PY
 
@@ -105,13 +112,20 @@ jobs:
           } > corpo.md
           gh issue create --title "Il Mare in Testa: possibili aggiornamenti ($(date +%d/%m/%Y))" --body-file corpo.md
 
+      - name: Avvisa se il sito del Ministero non risponde
+        if: steps.fonti.outputs.ok == '1' && steps.fonti.outputs.mit != '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create --title "Il Mare in Testa: sito del Ministero non letto ($(date +%d/%m/%Y))"             --body "Questa settimana il controllo ha letto solo le notizie: il sito del Ministero non ha risposto. Guarda a mano https://www.mit.gov.it/temi/patenti-mezzi-abilitazioni/patenti-nautiche/normativa (bastano due minuti) oppure aspetta il prossimo lunedì."
+
       - name: Avvisa se nessuna fonte risponde
         if: steps.fonti.outputs.ok != '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh issue create --title "Il Mare in Testa: controllo non riuscito ($(date +%d/%m/%Y))" \
-            --body "Il controllo automatico non è riuscito a leggere né la pagina del Ministero né le notizie. La data dell'ultimo controllo non è stata cambiata. Verifica a mano su mit.gov.it oppure aspetta il prossimo lunedì."
+            --body "Il controllo automatico non è riuscito a leggere né il sito del Ministero né le notizie. La data dell'ultimo controllo non è stata cambiata. Verifica a mano su mit.gov.it oppure aspetta il prossimo lunedì."
 
       - name: Segnalazione di prova
         if: inputs.prova

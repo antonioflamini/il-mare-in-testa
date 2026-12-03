@@ -79,6 +79,20 @@
   <p class="meta" id="meta">Caricamento…</p>
   <div id="list" aria-live="polite"></div>
 
+  <section class="box" id="norme">
+    <h2>Norme di riferimento</h2>
+    <p>I tre libri sono scritti su questi testi, verificati a dicembre 2026. Se una norma cambia, la novità compare in cima a questa pagina.</p>
+    <ul>
+      <li>Codice della nautica da diporto: <a href="https://www.mit.gov.it/normativa/decreto-legislativo-numero-171-del-18072005" rel="noopener">D.Lgs. 18 luglio 2005, n. 171</a>, con le modifiche della legge 7 maggio 2026, n. 70.</li>
+      <li>Regolamento di attuazione: D.M. 29 luglio 2008, n. 146, modificato dal D.M. 17 settembre 2024, n. 133.</li>
+      <li>Programmi d’esame: D.M. 10 agosto 2021, n. 323. Elenco dei quiz e dei carteggi: <a href="https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-131-del-31052022" rel="noopener">decreto dirigenziale n. 131 del 31 maggio 2022</a> (patenti A, B e C) e <a href="https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-62-del-18042025" rel="noopener">n. 62 del 18 aprile 2025</a> (D1).</li>
+      <li>Patente D1: D.M. 27 novembre 2024 e <a href="https://www.mit.gov.it/normativa/decreto-dirigenziale-n-199-del-22042026" rel="noopener">decreto dirigenziale n. 199 del 22 aprile 2026</a> (domanda, corso, prova e controlli), che ha sostituito il n. 31 del 3 febbraio 2026. Nuovo modello di patente per D1 e D2: <a href="https://www.mit.gov.it/normativa/decreto-dirigenziale-numero-195-del-19122025" rel="noopener">decreto dirigenziale n. 195 del 19 dicembre 2025</a>; le patenti già rilasciate restano valide fino alla scadenza.</li>
+      <li>Regole per evitare gli abbordi in mare: Regolamento internazionale del 1972 (COLREG).</li>
+      <li>Cassetta di pronto soccorso: decreto del Ministero della Salute del 1° ottobre 2015.</li>
+    </ul>
+    <p>Tutti gli atti sono sulla pagina <a href="https://www.mit.gov.it/temi/patenti-mezzi-abilitazioni/patenti-nautiche/normativa" rel="noopener">Normativa delle patenti nautiche</a> del Ministero delle infrastrutture e dei trasporti.</p>
+  </section>
+
   <section class="box" id="materiali">
     <h2>Materiali da scaricare</h2>
     <p>La carta didattica dei Volumi I e II in formato A4 orizzontale, con le soluzioni tracciate. Stampala <b>al 100% (dimensioni effettive)</b>: un primo di latitudine deve misurare 13 mm.</p>
@@ -195,7 +209,8 @@
       var last = (d.voci || []).map(function (v) { return v.data || ''; }).sort().pop();
       meta.textContent = 'Edizione di riferimento: ' + (d.edizione || '—') +
         (last ? ' · Ultimo aggiornamento: ' + fmtDate(last) : '') +
-        ' · Ultimo controllo delle fonti ufficiali: ' + fmtDate(d.ultimo_controllo) + ' (controllo automatico ogni lunedì).';
+        ' · Ultimo controllo delle fonti ufficiali: ' + fmtDate(d.ultimo_controllo) +
+        (d.fonti_lette ? ' (' + d.fonti_lette + ')' : '') + ' · controllo automatico ogni lunedì.';
       render();
     })
     .catch(function () { meta.textContent = 'Non riesco a caricare gli aggiornamenti in questo momento. Riprova tra poco.'; });
